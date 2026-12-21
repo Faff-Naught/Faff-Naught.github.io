@@ -1,6 +1,6 @@
 # Faff:Naught
 
-> Faff:Naught is a small software studio focused on removing everyday friction, beginning with The Peacemaker.
+> Faff:Naught is an independent software studio making tools for the people around us. Our first app is The Peacemaker.
 
 Faff:Naught is the trading name of Faff Naught Ltd.
 
@@ -19,6 +19,7 @@ The Peacemaker is an Android restaurant bill-splitting app for shared plates and
 
 - [Support](https://faffnaught.com/the-peacemaker/support.html)
 - [Privacy](https://faffnaught.com/the-peacemaker/privacy.html)
+- [Terms](https://faffnaught.com/the-peacemaker/terms.html)
 
 ## Optional
 
