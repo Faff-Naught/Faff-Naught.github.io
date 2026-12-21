@@ -97,6 +97,19 @@ h1 span { color: var(--gold); }
   font-size: clamp(1.12rem, 1.48vw, 1.35rem);
 }
 .hero-birds { width: 100%; }
+.missing { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
+.missing .hero { flex: 1; }
+.missing .intro { max-width: 31ch; }
+@media (min-width: 761px) {
+  .missing .hero { grid-template-columns: 43% 55%; padding-block: clamp(40px, 6vw, 86px); }
+}
+.missing .actions { flex-wrap: wrap; }
+.missing .play:hover { text-decoration: underline; }
+@media (min-width: 761px) and (max-width: 940px) {
+  .missing .actions { gap: 16px; font-size: .95rem; }
+  .missing .button { padding-inline: 16px; gap: 10px; }
+  .missing .actions a { font-size: inherit; }
+}
 .actions { gap: clamp(1.25rem, 2.5vw, 2.6rem); margin-top: 36px; }
 .button, .play {
   min-height: 54px;
