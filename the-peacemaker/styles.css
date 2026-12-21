@@ -157,7 +157,7 @@ h3 {
 
 h1 {
   margin-top: 16px;
-  font-size: clamp(3.4rem, 9vw, 7.8rem);
+  font-size: clamp(3.4rem, 9vw, 6.8rem);
   line-height: 0.9;
 }
 
@@ -187,7 +187,9 @@ h3 { font-size: clamp(1.35rem, 2vw, 1.75rem); }
   pointer-events: none;
 }
 
-.treaty-note p {
+.treaty-note .document-label { color: var(--champagne); }
+
+.treaty-note p:not(.document-label) {
   position: relative;
   margin: 16px 0 0;
   font-family: Fraunces, Georgia, serif;
@@ -304,6 +306,7 @@ h3 { font-size: clamp(1.35rem, 2vw, 1.75rem); }
 }
 
 @media (max-width: 480px) {
+  .hero h1 { font-size: min(14vw, 3.4rem); }
   .site-header,
   .site-footer,
   main { width: min(100% - 28px, 1040px); }
@@ -313,7 +316,7 @@ h3 { font-size: clamp(1.35rem, 2vw, 1.75rem); }
   .product-brand { gap: 7px; font-size: 0.84rem; }
   .product-brand img { width: 34px; height: 34px; border-radius: 9px; }
   .site-nav { gap: 10px 14px; }
-  .button { width: 100%; }
+  .button { width: 100%; text-align: center; }
   .legal-document { padding-inline: 20px; }
 }
 
