@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bromley Bins for Android – Privacy policy | Faff:Naught</title>
+  <meta name="description" content="How Bromley Bins for Android uses your postcode and council property ID, who receives them and how to remove your saved address.">
+  <link rel="canonical" href="https://faffnaught.com/bromley-bins/privacy/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .site-header { justify-content: space-between; min-height: 82px; padding-block: 14px; }
+    .policy { max-width: 1060px; margin-inline: auto; overflow-wrap: anywhere; }
+    .mast { display: grid; grid-template-columns: 1fr 23%; gap: 5%; align-items: center; padding-block: clamp(40px,6vw,76px); }
+    .mast h1 { margin: 18px 0; font-size: clamp(2.8rem,6.5vw,5.75rem); line-height: 1; }
+    .mast p:not(.kicker) { max-width: 53ch; }
+    .date { margin-top: 18px; color: var(--muted); font-size: .95rem; }
+    .body-grid { border-top: 1px solid var(--rule); padding-block: 42px 64px; display: grid; grid-template-columns: 24% 1fr; gap: 7%; }
+    .contents { display: flex; align-items: start; flex-direction: column; gap: 0; margin: 0; position: sticky; top: 2rem; align-self: start; }
+    .contents a { padding-block: 8px; }
+    article { max-width: 66ch; line-height: 1.65; }
+    article h2 { font-size: clamp(1.8rem,3vw,2.35rem); margin-bottom: 16px; }
+    article section + section { margin-top: 36px; padding-top: 34px; border-top: 1px solid var(--rule); }
+    article p + p { margin-top: 14px; }
+    article a, .contents a { text-decoration: underline; text-underline-offset: .2em; text-decoration-color: var(--gold); }
+    article a:hover, .contents a:hover { text-decoration-color: currentColor; }
+    @media (max-width: 800px) {
+      .body-grid { display: block; padding-block: 18px 40px; }
+      .contents { position: static; flex-direction: row; flex-wrap: wrap; gap: 0 20px; justify-content: flex-start; margin-bottom: 28px; }
+      .mast { position: relative; display: block; }
+      .mast img { position: absolute; right: 0; top: 18px; width: 58px; }
+      .mast .kicker { max-width: calc(100% - 66px); }
+      .mast h1 { margin-top: 30px; }
+      .policy { font-size: 1.04rem; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="wrap site-header">
+    <a class="brand" href="/" aria-label="Faff:Naught home">
+      <img class="day" src="/assets/faff-naught-wordmark.svg" width="1228" height="292" alt="Faff:Naught">
+      <img class="night" src="/assets/faff-naught-wordmark-reversed.svg" width="1228" height="292" alt="Faff:Naught">
+    </a>
+    <button class="theme-toggle" type="button" aria-label="Switch to evening mode" aria-pressed="false">
+      <svg class="theme-icon theme-icon-moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.25 14.13A7.5 7.5 0 0 1 9.87 3.75 8.5 8.5 0 1 0 20.25 14.13Z"/></svg>
+      <svg class="theme-icon theme-icon-sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.75V5M12 19v2.25M4.22 4.22l1.6 1.6M18.18 18.18l1.6 1.6M2.75 12H5M19 12h2.25M4.22 19.78l1.6-1.6M18.18 5.82l1.6-1.6"/></svg>
+    </button>
+  </header>
+  <script src="/theme.js"></script>
+  <main id="main" class="wrap policy">
+    <header class="mast">
+      <div>
+        <p class="kicker">Bromley Bins for Android</p>
+        <h1>Privacy policy</h1>
+        <p>You can explore a sample schedule without giving us an address. For live dates, your postcode goes to Bromley Council and your property ID goes to Sky No Limit.</p>
+        <p class="date">Last updated <time datetime="2026-12-22">22 December 2026</time></p>
+      </div>
+      <img class="day" src="/assets/faff-thinking.svg" width="568" height="510" alt="">
+      <img class="night" src="/assets/faff-thinking-moonlight.svg" width="568" height="518" alt="">
+    </header>
+    <div class="body-grid">
+      <nav class="contents" aria-label="On this page">
+        <a href="#app">Who runs the app</a>
+        <a href="#lookup">Finding your dates</a>
+        <a href="#storage">Storage and deletion</a>
+        <a href="#services">Service providers</a>
+        <a href="#rights">Your rights and contact</a>
+      </nav>
+      <article>
+        <section id="app">
+          <h2>Who runs the app</h2>
+          <p>Faff Naught Ltd, trading as Faff:Naught, publishes Bromley Bins for Android and is responsible for how the Android app handles personal data. We are independent of Bromley Council. This policy covers the Android app, not the separate iOS app.</p>
+          <p>There is no account, advertising or analytics SDK. We do not sell personal information. The app does not ask for your email address, access your contacts or use your phone’s location sensors.</p>
+        </section>
+        <section id="lookup">
+          <h2>Finding your dates</h2>
+          <p><strong>When you search,</strong> the app sends your postcode directly to <a href="https://recyclingservices.bromley.gov.uk/waste">Bromley Council’s waste service</a> over HTTPS. The council returns matching addresses and their property IDs. Filtering those results happens on your device. The app discards the search and unselected results when you leave the search screen.</p>
+          <p><strong>When you confirm your address,</strong> the app saves the address on your device. It sends the council’s property ID to Sky No Limit, Michael Wagstaff’s collection service, over HTTPS. The ID identifies a specific property. The app does not send your typed postcode or the address label to Sky No Limit.</p>
+          <p>The service returns collection dates and bin types based on council data. The app uses the same ID when you refresh, when you reopen it and an update is due, and for background checks roughly every six hours while connected. These requests go directly to the two services. Faff Naught does not run a separate address database.</p>
+        </section>
+        <section id="storage">
+          <h2>Storage and deletion</h2>
+          <p>Your phone keeps your selected address, property ID, latest schedule, refresh status, bin filters and reminder settings in private app storage. Android backup is disabled for this data. The app replaces cached dates when it receives an updated schedule.</p>
+          <p>Reminders are optional and scheduled on your device. The home screen widget and notifications can show dates or bin types to anyone who can see your screen. They omit the address label. You can turn off reminders in Settings or revoke notification permission in Android.</p>
+          <p><strong>To remove your address,</strong> open Settings in Bromley Bins, choose <strong>Forget</strong> under Your address and confirm. This clears the saved address, property ID and schedule and stops automatic reminders and refreshes for that property. It keeps your bin filters and preferred time. Clearing app storage in Android or uninstalling removes all local app settings.</p>
+          <p>Removing local data cannot recall a request already sent or delete records held by another service.</p>
+        </section>
+        <section id="services">
+          <h2>Service providers</h2>
+          <p>Online services receive your IP address and technical request information. The property ID forms part of the schedule request URL and may appear in logs. The services may keep security logs or cached responses. Their own notices explain how they handle data.</p>
+          <p>See <a href="https://www.bromley.gov.uk/privacy">Bromley Council’s privacy notice</a> and section 02 of the <a href="https://skynolimit.dev/privacy_policy">Sky No Limit privacy policy</a>. Sky No Limit uses Hetzner in Finland and Cloudflare’s global network. Its notice describes safeguards for international transfers and says records are kept as needed to run and protect the service. It gives no fixed retention period for Bromley Bins requests.</p>
+          <p>This page uses GitHub Pages. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> logs visitor IP addresses for security. The theme switch stores your choice in your browser until you clear site data.</p>
+        </section>
+        <section id="rights">
+          <h2>Your rights and contact</h2>
+          <p>We rely on our legitimate interests in providing the collection information you request, keeping the app working and responding to enquiries. You can object to this processing. If you email us, we use your email address and message to respond and keep them only as long as needed to handle the enquiry and meet legal obligations.</p>
+          <p>To ask a question or request access, correction, deletion or restriction of your data, email <a href="mailto:hello@faffnaught.com">hello@faffnaught.com</a>. Please leave out your home address and property ID unless needed. We can help direct requests about another provider’s records to that provider.</p>
+          <p>You can complain to us or to the UK <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner’s Office</a>. We’ll update the date above if this policy changes.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+  <footer class="wrap site-footer">
+    <p>Faff:Naught is the trading name of Faff Naught Ltd.</p>
+    <a href="/">Studio home</a>
+    <a href="mailto:hello@faffnaught.com">Contact</a>
+  </footer>
+</body>
+</html>
